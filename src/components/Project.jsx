@@ -11,13 +11,12 @@ const projects = [
     note: "Confidential company project – links not shared.",
   },
   {
-    title: "CodeMentor AI",
-    techStack: "FULL STACK | AI DEVELOPMENT",
-    imageUrl: "/Project_Images/CodeMentorAI.png",
-    liveLink: "https://code-mentor-ai-3db2.vercel.app/",
-    githubLink: "https://github.com/Shoaib1890/CodeMentor-AI",
+    title: "FrameVault",
+    techStack: "NEXT.JS | FULL STACK | TYPESCRIPT",
+    imageUrl: "/Project_Images/FrameVault.jpg",
+    liveLink: "https://photobooth-kappa-inky.vercel.app/",
+    githubLink: "https://github.com/Shoaib1890/Trizen-Photobooth",
   },
-  
   {
     title: "Smart Portfolio Insights",
     techStack: "MERN STACK | WEB DEVELOPMENT",
@@ -26,11 +25,11 @@ const projects = [
     githubLink: "https://github.com/Shoaib1890/alpha-stock-whisperer-india.git",
   },
   {
-    title: "Trizen Gallery",
-    techStack: "NEXT.JS | FULL STACK | TYPESCRIPT",
-    imageUrl: "/Project_Images/TrizenGallery.png",
-    liveLink: "https://photobooth-kappa-inky.vercel.app/",
-    githubLink: "https://github.com/Shoaib1890/Trizen-Photobooth",
+    title: "CodeMentor AI",
+    techStack: "FULL STACK | AI DEVELOPMENT",
+    imageUrl: "/Project_Images/CodeMentorAI.png",
+    liveLink: "https://code-mentor-ai-3db2.vercel.app/",
+    githubLink: "https://github.com/Shoaib1890/CodeMentor-AI",
   },
   {
     title: "Appointment Board",
