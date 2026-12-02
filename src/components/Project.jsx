@@ -69,7 +69,7 @@ const projects = [
   {
     title: "Job Application Tracker",
     techStack: "REACT | WEB DEVELOPMENT",
-    imageUrl: "/Project_Images/jobapplication.png",
+    imageUrl: "/Project_Images/jobapplication.jpg",
     liveLink: "https://job-application-tracker-three-lake.vercel.app/",
     githubLink: "https://github.com/Shoaib1890/genesis-makers-space.git",
   },
@@ -83,7 +83,7 @@ const projects = [
   {
     title: "Currency Convertor",
     techStack: "JAVASCRIPT | WEB DEVELOPMENT",
-    imageUrl: "/Project_Images/CurrencyConvertor.png",
+    imageUrl: "/Project_Images/CurrencyConvertor.jpg",
     liveLink: "https://currency-convertor-tan-kappa.vercel.app/",
     githubLink: "https://github.com/Shoaib1890/Currency-Convertor.git",
   },
