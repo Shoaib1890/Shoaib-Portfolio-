@@ -25,6 +25,13 @@ const projects = [
     githubLink: "https://github.com/Shoaib1890/alpha-stock-whisperer-india.git",
   },
   {
+    title: "Aurum Alert",
+    techStack: "NEXT.JS | GOLDAPI | TELEGRAM BOT",
+    imageUrl: "/Project_Images/AurumAlert.jpg",
+    liveLink: "https://aurumalert.vercel.app/",
+    githubLink: "https://github.com/Shoaib1890/Aurum-Alert",
+  },
+  {
     title: "CodeMentor AI",
     techStack: "FULL STACK | AI DEVELOPMENT",
     imageUrl: "/Project_Images/CodeMentorAI.png",
