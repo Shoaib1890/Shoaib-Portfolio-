@@ -20,7 +20,7 @@ const projects = [
   {
     title: "Smart Portfolio Insights",
     techStack: "MERN STACK | WEB DEVELOPMENT",
-    imageUrl: "/Project_Images/SmartPortfolio.png",
+    imageUrl: "/Project_Images/SmartPortfolio.jpg",
     liveLink: "https://stockpulsefinal.vercel.app/",
     githubLink: "https://github.com/Shoaib1890/alpha-stock-whisperer-india.git",
   },
